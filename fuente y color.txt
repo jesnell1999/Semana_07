@@ -1,0 +1,45 @@
+Fuente:
+font-family: 'Montserrat', sans-serif;
+
+Colores:
+color-principal: #2f80ed;
+color-secundario: #4f4f4f;
+color-gray: #828282;
+
+Enlace:
+https://669099dadc6b2ea57538f2dc--majestic-sawine-dcf02c.netlify.app/
+
+/*utils*/
+.d-flex{
+  display: flex;
+}
+.f-direction-column{
+  flex-direction:column ;
+}
+.a-items-center{
+  align-items: center;
+}
+.f-1{
+  flex: 1;
+}
+.g-3 {
+  gap: 1rem;
+}
+.g-4 {
+  gap: 1.5rem
+}
+@media (width >=768px) {
+  .md\:f-direction-row {
+    flex-direction: row;
+  }
+}
+.box-diferent {
+  width: 256px;
+  height: 256px;
+  background-color: rgb(135, 207, 235, 0.75);
+}
+.box {
+  width: 64px;
+  height: 64px;
+  background-color: rgb(30, 143, 255, 0.75);
+}

@@ -1,0 +1,153 @@
+/*globals*/
+:root {
+--primary-font: 'Montserrat', sans-serif;
+--main-color: #2f80ed;
+--secondary-color-: #4f4f4f;
+--color-gray: #ccc8c8;
+--color-white: white;
+--color-black: black;
+--size: 0.25rem
+}
+body {
+    margin: 0;
+    background-color: var(--color-gray);
+    color: var(--secondary-color-);
+    font-family: var(--primary-font);
+    font-size: medium;
+    font-weight: lighter;
+}
+/*elements*/
+main {
+    margin: 0;
+    min-width: 480px;
+}
+aside {
+    min-width: 360px;
+}
+.main_container {
+    grid-template-columns: 1fr 2fr;
+    margin: calc(var(--size)*8);
+    gap: calc(var(--size)*4) ;
+}
+h1 {
+    margin: calc(var(--size)*2) 0 0 0;
+}
+.subtitle {
+    margin: 0 0 calc(var(--size)*4) 0;
+}
+.skills_grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: calc(var( --size)*4);
+}
+    .skills_card:nth-child(1) {
+        grid-row: span 2;
+    }
+.span {
+    color: var(--color-black);
+    font-weight: bold;
+}
+.article {
+    flex: 1 2;
+}
+.article img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.profile img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.card_img {
+    width: 25%;
+    height: auto;
+    object-fit: contain;
+}
+.hobbies img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.blogs {
+    flex: 1 2;
+}
+.blogs img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.card {
+    flex: 1 2;
+    border-radius: 10px;
+    padding: calc(var(--size)*2) ;
+}
+button {
+    background-color: var(--main-color);
+    color: var(--color-white);
+    border-color: var(--main-color);
+    border-style: solid ;
+    border-width: 1px;
+    border-radius: 5px;
+    padding: calc(var(--size)*2) calc(var(--size)*8);
+}
+button.alternative {
+    background-color: var(--color-white);
+    color: var(--main-color);
+    border-color: var(--main-color);
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 5px;
+}
+a {
+    text-decoration: none;
+}
+/*utils*/
+.d_flex{
+display: flex;
+}
+.d_grid {
+    display: grid;
+}
+.f-direction_column {
+flex-direction:column ;
+}
+.f-direction_row {
+    flex-direction: row;
+}
+.a-items_center{
+align-items: center;
+}
+.t-a_center {
+text-align: center;
+}
+.padding{
+padding: calc(var(--size)*4);
+}
+.g_1 {
+gap: 1rem;
+}
+.background {
+background-color: var(--color-white);
+margin: 0 0 calc(var(--size)*4) 0;
+border-radius: 15px;
+border-style: outset;
+}
+/*media*/
+@media (max-width : 560px) {
+    .main_container {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width : 880px) {
+    .skills_grid {
+        grid-template-columns: 1fr;
+    }
+        .article {
+        flex-direction: column;
+    }
+    .blogs div {
+    flex-direction: column;
+    }
+}
